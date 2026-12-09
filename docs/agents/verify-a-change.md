@@ -4,7 +4,8 @@ Passing CI is not a review, and unit tests are not a live check. Every change
 goes through these steps, in this order, before its pull request opens.
 
 1. Commit the change.
-2. Run `/code-review` and fix what it finds. Do this for work another agent
+2. Check the diff against each rule in `docs/design-rules.md`. Then run
+   `/code-review` and fix what it finds. Do this for work another agent
    wrote too, before you vouch for it.
 3. Run `/simplify` and apply its cleanups.
 4. Check the change live, on this final code (see below). The step is done

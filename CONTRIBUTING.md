@@ -36,8 +36,10 @@ bun run test
 bun run build
 ```
 
-[GLOSSARY.md](GLOSSARY.md) explains the words the code uses, and
-[docs/adr/](docs/adr/) records the larger design decisions.
+[docs/design-rules.md](docs/design-rules.md) lists the rules for types and
+function signatures that a review checks. [GLOSSARY.md](GLOSSARY.md) explains
+the words the code uses, and [docs/adr/](docs/adr/) records the larger design
+decisions.
 
 ## Pull requests
 
