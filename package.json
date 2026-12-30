@@ -12,7 +12,7 @@
     "build": "bun build src/index.ts --compile --outfile dist/__NAME__"
   },
   "devDependencies": {
-    "@types/bun": "1.4.5",
+    "@types/bun": "1.5.0",
     "typescript": "6.0.3"
   }
 }
